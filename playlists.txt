@@ -1,0 +1,12 @@
+Study Focus | Study Music | Leberch | Study | audio/leberch_study.mp3
+Study Focus | Mountain Study | The Mountain | Study | audio/mountain_study.mp3
+Study Focus | Luceris Study | Luceris | Study | audio/luceris_study.mp3
+Study Focus | Velario Study | Velario Music | Study | audio/velario_study.mp3
+Road Trip | Driving Car | Gr0za | Automotive | audio/gr0za_driving_car.mp3
+Road Trip | Automotive Drive | Gr0za | Automotive | audio/gr0za_automotive.mp3
+Road Trip | Automotive Driving | IEP Music | Automotive | audio/iep_automotive_driving.mp3
+Road Trip | Theme Music | Monume | Theme | audio/monume_theme.mp3
+Chill | Light Room | Atlas Audio | Study | audio/atlas_light_room.mp3
+Chill | Atlas Study | Atlas Audio | Study | audio/atlas_study.mp3
+Chill | Mountain Study | The Mountain | Study | audio/mountain_study.mp3
+Chill | Theme Music | Monume | Theme | audio/monume_theme.mp3
